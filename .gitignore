@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data - DO NOT COMMIT DATA FILES
+data/
+*.csv
+*.parquet
+*.feather
+*.xlsx
+*.xls
+*.zip
+*.gz
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# Build artifacts
+dist/
+build/
+
+
